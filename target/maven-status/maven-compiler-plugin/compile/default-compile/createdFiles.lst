@@ -1,0 +1,8 @@
+com\transportista\despacho\service\S3Service.class
+com\transportista\despacho\service\EfsService.class
+com\transportista\despacho\controller\GuiaDespachoController.class
+com\transportista\despacho\config\AwsConfig.class
+com\transportista\despacho\service\PdfGeneratorService.class
+com\transportista\despacho\service\GuiaDespachoService.class
+com\transportista\despacho\DespachoApplication.class
+com\transportista\despacho\model\GuiaDespacho.class
